@@ -1,4 +1,4 @@
-# Hello Business Studio
+# ORVÉLIS STUDIO
 
 I don't have a website yet. This is what I want to build first: A website for my business: home, about, services and contact pages.
 
