@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- No backend: no database, auth, server-stored forms or paid APIs. Why: the owner wants a zero-cost static catalogue; orders go through WhatsApp links.
+- Commercial values live only in `src/config/` (`site.ts` WhatsApp/Instagram, `pricing.ts` plans, `collections.ts` collections and photos). Why: the owner edits them in one place; per-image price and savings are derived, never hard-coded.
+- Every WhatsApp link is built with `whatsappUrl()` in `src/lib/whatsapp.ts`. Why: one number and consistent messages everywhere.
+- Fonts are self-hosted woff2 files in `src/assets/fonts` with `@font-face` in `src/styles.css`; add no third-party scripts, trackers or remote fonts. Why: the privacy policy states what the site loads.
+- Light sections use the `.theme-ivory` class, which flips the tokens locally; components use tokens only.
